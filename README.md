@@ -1,3 +1,29 @@
+# Military-AI — Rearmed Edition
+
+**A fork edition of [Military AI](https://github.com/AI-Guru/military-ai), the resource collection created by Dr. Tristan Behrens.** Upstream is a curated collection of resources about artificial intelligence in the military — papers, projects and media coverage. This repository is Andy Le's Rearmed edition of that collection. The upstream project comes first here: the catalogue below is Behrens' collection, kept intact except for the audited corrections and dated additions listed in the changelog, and Behrens is credited as the collection's creator throughout.
+
+## Andy's delta — the Rearmed edition
+
+- **Audit of inherited entries:** all inherited source links were checked; three entry dates and one entry summary were corrected against their primary sources (details in the December 2026 changelog below).
+- **2025–2026 expansion:** 12 new entries, each verified at its primary source, extending the catalogue with the 2025–2026 wave.
+
+## Status
+
+- Current head: `8eff3274` on `main` — the Rearmed edition commit, on top of upstream head `26f72d07`.
+- This is a documentation collection: there is nothing to install or run. Read the catalogue below, starting with the Science section.
+
+## Licence note
+
+This repository contains **no separate LICENSE file** — it holds only this README and the collection's banner image, as did the upstream snapshot it forked. No licence terms are asserted here beyond the upstream project's own; refer to [AI-Guru/military-ai](https://github.com/AI-Guru/military-ai) for the upstream project's terms.
+
+## Credits
+
+- **Dr. Tristan Behrens** — creator of the original Military AI collection: [github.com/AI-Guru/military-ai](https://github.com/AI-Guru/military-ai).
+- **Andy Le** — the Rearmed edition.
+- **Samus** — audit and additions work on this edition (credited as Andy + Samus in the changelog below).
+
+---
+
 # Artificial Intelligence in the Military - Dr. Tristan Behrens
 
 ![Military AI](militaryai.png)
