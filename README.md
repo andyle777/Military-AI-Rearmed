@@ -9,7 +9,9 @@
 
 ## Status
 
-- Current head: `8eff3274` on `main` — the Rearmed edition commit, on top of upstream head `26f72d07`.
+The `b0770016` follow-up is documentation-only. The catalogue is a research bibliography, not a deployed military system; the upstream creator and existing copyright/licence status remain unchanged.
+
+- Catalogue revision: `8eff3274` on `main` — the Rearmed edition commit, on top of upstream head `26f72d07`.
 - This is a documentation collection: there is nothing to install or run. Read the catalogue below, starting with the Science section.
 
 ## Licence note
